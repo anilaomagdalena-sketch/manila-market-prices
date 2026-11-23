@@ -157,6 +157,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,ampalaya,105,100,110,market,2
 2026-11-02,cartimar,ampalaya,116.67,110,120,market,3
 2026-11-09,cartimar,ampalaya,126.67,120,140,market,3
+2026-11-16,cartimar,ampalaya,110,110,110,market,2
 2026-08-17,cartimar,bangus,250,250,250,market,4
 2026-08-24,cartimar,bangus,250,250,250,market,5
 2026-08-31,cartimar,bangus,250,250,250,market,5
@@ -170,6 +171,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,bangus,265,265,265,market,2
 2026-11-02,cartimar,bangus,300,300,300,market,3
 2026-11-09,cartimar,bangus,290,270,300,market,3
+2026-11-16,cartimar,bangus,300,300,300,market,2
 2025-02-03,cartimar,cabbage,72.5,60,85,market,2
 2025-02-10,cartimar,cabbage,68.33,60,80,market,3
 2025-02-17,cartimar,cabbage,44.17,35,50,market,6
@@ -263,6 +265,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,cabbage,142.5,140,145,market,2
 2026-11-02,cartimar,cabbage,260,260,260,market,3
 2026-11-09,cartimar,cabbage,243.33,210,260,market,3
+2026-11-16,cartimar,cabbage,260,260,260,market,2
 2024-01-08,cartimar,cabbage_rareball,36.5,35,38,market,1
 2024-01-15,cartimar,cabbage_rareball,40,40,40,market,1
 2024-02-05,cartimar,cabbage_rareball,35,35,35,market,1
@@ -379,6 +382,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,calamansi,120,120,120,market,2
 2026-11-02,cartimar,calamansi,116.67,110,120,market,3
 2026-11-09,cartimar,calamansi,115,100,135,market,3
+2026-11-16,cartimar,calamansi,100,100,100,market,2
 2026-08-17,cartimar,carrot,117.5,90,140,market,4
 2026-08-24,cartimar,carrot,135,90,140,market,5
 2026-08-31,cartimar,carrot,112,90,130,market,5
@@ -392,6 +396,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,carrot,170,170,170,market,2
 2026-11-02,cartimar,carrot,175,165,180,market,3
 2026-11-09,cartimar,carrot,173.33,160,200,market,3
+2026-11-16,cartimar,carrot,160,160,160,market,2
 2026-08-17,cartimar,chayote,65,50,80,market,4
 2026-08-24,cartimar,chayote,64,60,80,market,5
 2026-08-31,cartimar,chayote,94,85,110,market,5
@@ -405,6 +410,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,chayote,37.5,35,40,market,2
 2026-11-02,cartimar,chayote,38.33,35,40,market,3
 2026-11-09,cartimar,chayote,49.17,40,65,market,3
+2026-11-16,cartimar,chayote,45,45,45,market,2
 2026-08-17,cartimar,chili_green,156.25,130,200,market,4
 2026-08-24,cartimar,chili_green,189,130,220,market,5
 2026-08-31,cartimar,chili_green,204,200,210,market,5
@@ -418,6 +424,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,chili_green,150,150,150,market,2
 2026-11-02,cartimar,chili_green,130,130,130,market,3
 2026-11-09,cartimar,chili_green,123.33,100,140,market,3
+2026-11-16,cartimar,chili_green,120,120,120,market,2
 2026-08-17,cartimar,chili_red,110,100,120,market,4
 2026-08-24,cartimar,chili_red,162,100,190,market,5
 2026-08-31,cartimar,chili_red,181,180,185,market,5
@@ -431,6 +438,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,chili_red,300,280,320,market,2
 2026-11-02,cartimar,chili_red,266.67,260,280,market,3
 2026-11-09,cartimar,chili_red,216.67,180,250,market,3
+2026-11-16,cartimar,chili_red,170,160,180,market,2
 2025-02-03,cartimar,eggplant,120,100,140,market,1
 2025-02-10,cartimar,eggplant,106.67,80,120,market,3
 2025-02-17,cartimar,eggplant,94.17,80,110,market,6
@@ -524,6 +532,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,eggplant,100,100,100,market,2
 2026-11-02,cartimar,eggplant,126.67,120,130,market,3
 2026-11-09,cartimar,eggplant,143.33,130,150,market,3
+2026-11-16,cartimar,eggplant,140,140,140,market,2
 2023-11-06,cartimar,galunggong_local,282,280,300,market,5
 2023-11-13,cartimar,galunggong_local,258.75,250,260,market,4
 2023-11-20,cartimar,galunggong_local,290,260,300,market,4
@@ -613,6 +622,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,galunggong_local,350,350,350,market,2
 2026-11-02,cartimar,galunggong_local,345,335,350,market,3
 2026-11-09,cartimar,galunggong_local,330,320,335,market,3
+2026-11-16,cartimar,galunggong_local,335,335,335,market,2
 2023-11-06,cartimar,pechay_baguio,49.38,40,80,market,4
 2023-11-13,cartimar,pechay_baguio,40,30,50,market,5
 2023-11-20,cartimar,pechay_baguio,46.88,40,50,market,4
@@ -692,6 +702,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,pechay_baguio,60,50,70,market,2
 2026-11-02,cartimar,pechay_baguio,50,50,50,market,3
 2026-11-09,cartimar,pechay_baguio,68.33,45,115,market,3
+2026-11-16,cartimar,pechay_baguio,37.5,35,40,market,2
 2026-08-17,cartimar,potato,142.5,110,170,market,4
 2026-08-24,cartimar,potato,133,110,160,market,5
 2026-08-31,cartimar,potato,148,130,180,market,5
@@ -705,6 +716,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,potato,175,170,180,market,2
 2026-11-02,cartimar,potato,166.67,160,170,market,3
 2026-11-09,cartimar,potato,173.33,170,180,market,3
+2026-11-16,cartimar,potato,160,160,160,market,2
 2023-11-06,cartimar,red_onion_local,127,100,160,market,5
 2023-11-13,cartimar,red_onion_local,134,100,155,market,5
 2023-11-20,cartimar,red_onion_local,154.5,120,200,market,5
@@ -995,6 +1007,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,tilapia,180,180,180,market,2
 2026-11-02,cartimar,tilapia,180,180,180,market,3
 2026-11-09,cartimar,tilapia,176.67,170,180,market,3
+2026-11-16,cartimar,tilapia,180,180,180,market,2
 2023-11-06,cartimar,tomato,120,100,140,market,5
 2023-11-13,cartimar,tomato,91,80,110,market,5
 2023-11-20,cartimar,tomato,84.5,75,100,market,5
@@ -1153,6 +1166,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,cartimar,tomato,95,90,100,market,2
 2026-11-02,cartimar,tomato,115,100,130,market,3
 2026-11-09,cartimar,tomato,130,120,140,market,3
+2026-11-16,cartimar,tomato,120,110,130,market,2
 2026-08-17,cartimar,white_onion_local,172.5,160,185,market,4
 2026-08-24,cartimar,white_onion_local,176.4,150,194,market,5
 2026-08-31,cartimar,white_onion_local,160,160,160,market,5
@@ -1465,7 +1479,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,alumahan,354.29,220,450,prevailing,7
 2026-10-26,ncr,alumahan,347.14,240,450,prevailing,7
 2026-11-02,ncr,alumahan,357.14,240,460,prevailing,7
-2026-11-09,ncr,alumahan,343.33,240,450,prevailing,6
+2026-11-09,ncr,alumahan,345.71,240,450,prevailing,7
+2026-11-16,ncr,alumahan,300,180,450,prevailing,7
 2020-11-02,ncr,ampalaya,120,90,160,prevailing,4
 2020-11-09,ncr,ampalaya,120,100,150,prevailing,4
 2020-11-16,ncr,ampalaya,226,150,350,prevailing,5
@@ -1779,7 +1794,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,ampalaya,120,50,180,prevailing,7
 2026-10-26,ncr,ampalaya,120,45,180,prevailing,7
 2026-11-02,ncr,ampalaya,118.57,50,150,prevailing,7
-2026-11-09,ncr,ampalaya,120,40,150,prevailing,6
+2026-11-09,ncr,ampalaya,120,40,150,prevailing,7
+2026-11-16,ncr,ampalaya,111.43,50,160,prevailing,7
 2024-11-18,ncr,avocado,539.17,120,600,midpoint,6
 2024-11-25,ncr,avocado,571.67,550,600,midpoint,6
 2024-12-02,ncr,avocado,500,400,600,midpoint,5
@@ -1883,7 +1899,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,avocado,400,180,680,prevailing,7
 2026-10-26,ncr,avocado,575,350,680,prevailing,7
 2026-11-02,ncr,avocado,385.71,350,680,prevailing,7
-2026-11-09,ncr,avocado,387.5,300,680,prevailing,6
+2026-11-09,ncr,avocado,382.14,300,680,prevailing,7
+2026-11-16,ncr,avocado,371.43,280,650,prevailing,7
 2020-11-02,ncr,baguio_beans,145,100,180,prevailing,4
 2020-11-09,ncr,baguio_beans,125,100,160,prevailing,4
 2020-11-16,ncr,baguio_beans,134,90,180,prevailing,5
@@ -2188,7 +2205,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,baguio_beans,120,60,180,prevailing,7
 2026-10-26,ncr,baguio_beans,120,60,200,prevailing,7
 2026-11-02,ncr,baguio_beans,120,50,200,prevailing,7
-2026-11-09,ncr,baguio_beans,120,60,200,prevailing,6
+2026-11-09,ncr,baguio_beans,120,60,200,prevailing,7
+2026-11-16,ncr,baguio_beans,120,40,200,prevailing,7
 2020-11-02,ncr,banana_lakatan,85,55,100,prevailing,4
 2020-11-09,ncr,banana_lakatan,87.5,50,100,prevailing,4
 2020-11-16,ncr,banana_lakatan,88,50,100,prevailing,5
@@ -2494,7 +2512,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,banana_lakatan,100,50,110,prevailing,7
 2026-10-26,ncr,banana_lakatan,100,60,120,prevailing,7
 2026-11-02,ncr,banana_lakatan,100,60,120,prevailing,7
-2026-11-09,ncr,banana_lakatan,100,55,120,prevailing,6
+2026-11-09,ncr,banana_lakatan,100,55,120,prevailing,7
+2026-11-16,ncr,banana_lakatan,100,50,130,prevailing,7
 2020-11-02,ncr,banana_latundan,67.5,40,80,prevailing,4
 2020-11-09,ncr,banana_latundan,67.5,50,80,prevailing,4
 2020-11-16,ncr,banana_latundan,67,50,80,prevailing,5
@@ -2800,7 +2819,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,banana_latundan,77.86,45,100,prevailing,7
 2026-10-26,ncr,banana_latundan,78.57,30,100,prevailing,7
 2026-11-02,ncr,banana_latundan,79.29,30,100,prevailing,7
-2026-11-09,ncr,banana_latundan,80,40,100,prevailing,6
+2026-11-09,ncr,banana_latundan,80,40,100,prevailing,7
+2026-11-16,ncr,banana_latundan,78.57,35,100,prevailing,7
 2024-11-18,ncr,banana_saba,52.92,25,80,midpoint,6
 2024-11-25,ncr,banana_saba,54.58,30,80,midpoint,6
 2024-12-02,ncr,banana_saba,50.5,25,80,midpoint,5
@@ -2904,7 +2924,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,banana_saba,70,45,85,prevailing,7
 2026-10-26,ncr,banana_saba,70,45,85,prevailing,7
 2026-11-02,ncr,banana_saba,70,45,85,prevailing,7
-2026-11-09,ncr,banana_saba,70,45,85,prevailing,6
+2026-11-09,ncr,banana_saba,70,45,90,prevailing,7
+2026-11-16,ncr,banana_saba,70,40,85,prevailing,7
 2020-11-02,ncr,bangus,150,110,240,prevailing,4
 2020-11-09,ncr,bangus,137.5,115,220,prevailing,4
 2020-11-16,ncr,bangus,160,120,220,prevailing,5
@@ -3210,7 +3231,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,bangus,260,160,290,prevailing,7
 2026-10-26,ncr,bangus,260,160,290,prevailing,7
 2026-11-02,ncr,bangus,260,160,290,prevailing,7
-2026-11-09,ncr,bangus,256.67,160,290,prevailing,6
+2026-11-09,ncr,bangus,254.29,160,290,prevailing,7
+2026-11-16,ncr,bangus,240,160,290,prevailing,7
 2025-03-31,ncr,bangus_large,223.62,,,prevailing,2
 2025-04-07,ncr,bangus_large,218,,,prevailing,1
 2025-04-14,ncr,bangus_large,217.5,,,prevailing,1
@@ -3581,7 +3603,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,beef_brisket,446.92,390,530,average,7
 2026-10-26,ncr,beef_brisket,447,390,530,average,7
 2026-11-02,ncr,beef_brisket,448.8,390,530,average,7
-2026-11-09,ncr,beef_brisket,448.56,390,530,average,6
+2026-11-09,ncr,beef_brisket,449.22,390,530,average,7
+2026-11-16,ncr,beef_brisket,449.23,390,530,average,7
 2020-11-02,ncr,beef_rump,380,340,420,prevailing,4
 2020-11-09,ncr,beef_rump,380,300,420,prevailing,4
 2020-11-16,ncr,beef_rump,380,340,420,prevailing,5
@@ -3887,7 +3910,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,beef_rump,502.58,430,550,average,7
 2026-10-26,ncr,beef_rump,504.26,430,550,average,7
 2026-11-02,ncr,beef_rump,504.61,430,550,average,7
-2026-11-09,ncr,beef_rump,504.15,430,550,average,6
+2026-11-09,ncr,beef_rump,504.84,430,550,average,7
+2026-11-16,ncr,beef_rump,505.83,430,580,average,7
 2024-02-12,ncr,bell_pepper_green,220,140,300,midpoint,1
 2024-02-19,ncr,bell_pepper_green,223,130,300,midpoint,5
 2024-02-26,ncr,bell_pepper_green,220,130,300,midpoint,5
@@ -4031,7 +4055,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,bell_pepper_green,339.29,120,450,prevailing,7
 2026-10-26,ncr,bell_pepper_green,267.86,120,400,prevailing,7
 2026-11-02,ncr,bell_pepper_green,300,110,450,prevailing,7
-2026-11-09,ncr,bell_pepper_green,270.83,100,400,prevailing,6
+2026-11-09,ncr,bell_pepper_green,275,100,400,prevailing,7
+2026-11-16,ncr,bell_pepper_green,253.57,100,350,prevailing,7
 2024-02-12,ncr,bell_pepper_red,215,130,300,midpoint,1
 2024-02-19,ncr,bell_pepper_red,223,140,300,midpoint,5
 2024-02-26,ncr,bell_pepper_red,225,150,300,midpoint,5
@@ -4175,7 +4200,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,bell_pepper_red,300,100,500,prevailing,7
 2026-10-26,ncr,bell_pepper_red,253.57,100,400,prevailing,7
 2026-11-02,ncr,bell_pepper_red,250,80,400,prevailing,7
-2026-11-09,ncr,bell_pepper_red,250,90,350,prevailing,6
+2026-11-09,ncr,bell_pepper_red,250,90,350,prevailing,7
+2026-11-16,ncr,bell_pepper_red,203.57,80,350,prevailing,7
 2024-04-15,ncr,bonito,200,,,prevailing,3
 2024-04-22,ncr,bonito,186.67,120,280,midpoint,6
 2024-04-29,ncr,bonito,188.33,140,200,midpoint,6
@@ -4314,7 +4340,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-09-28,ncr,broccoli,206.43,200,260,prevailing,7
 2026-10-05,ncr,broccoli,267.5,250,280,prevailing,2
 2026-11-02,ncr,broccoli,271.43,150,350,prevailing,7
-2026-11-09,ncr,broccoli,241.67,160,350,prevailing,6
+2026-11-09,ncr,broccoli,242.86,160,350,prevailing,7
+2026-11-16,ncr,broccoli,221.43,140,320,prevailing,7
 2025-05-12,ncr,broccoli_imported,240,,,prevailing,1
 2025-05-19,ncr,broccoli_imported,267.5,,,prevailing,2
 2025-06-02,ncr,broccoli_imported,240,,,prevailing,1
@@ -4645,7 +4672,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,cabbage_rareball,160,80,240,prevailing,7
 2026-10-26,ncr,cabbage_rareball,177.14,100,210,prevailing,7
 2026-11-02,ncr,cabbage_rareball,178.57,120,240,prevailing,7
-2026-11-09,ncr,cabbage_rareball,159.17,80,220,prevailing,6
+2026-11-09,ncr,cabbage_rareball,153.57,80,220,prevailing,7
+2026-11-16,ncr,cabbage_rareball,120,60,220,prevailing,7
 2020-11-02,ncr,cabbage_scorpio,82.5,50,120,prevailing,4
 2020-11-09,ncr,cabbage_scorpio,80,70,100,prevailing,4
 2020-11-16,ncr,cabbage_scorpio,104,70,150,prevailing,5
@@ -4838,7 +4866,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,cabbage_scorpio,155,130,180,prevailing,7
 2026-10-26,ncr,cabbage_scorpio,177.14,125,200,prevailing,7
 2026-11-02,ncr,cabbage_scorpio,183.81,130,220,prevailing,7
-2026-11-09,ncr,cabbage_scorpio,151.39,120,200,prevailing,6
+2026-11-09,ncr,cabbage_scorpio,152.14,120,200,prevailing,7
+2026-11-16,ncr,cabbage_scorpio,126.43,80,180,prevailing,7
 2024-01-08,ncr,cabbage_wonderball,55,35,80,midpoint,3
 2024-01-15,ncr,cabbage_wonderball,49.8,33,70,midpoint,5
 2024-01-22,ncr,cabbage_wonderball,54.5,30,80,midpoint,5
@@ -4987,7 +5016,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,cabbage_wonderball,150,120,200,prevailing,7
 2026-10-26,ncr,cabbage_wonderball,180,100,200,prevailing,7
 2026-11-02,ncr,cabbage_wonderball,180,120,230,prevailing,7
-2026-11-09,ncr,cabbage_wonderball,143.33,70,200,prevailing,6
+2026-11-09,ncr,cabbage_wonderball,140,70,200,prevailing,7
+2026-11-16,ncr,cabbage_wonderball,111.43,60,180,prevailing,7
 2020-11-02,ncr,calamansi,50,40,80,prevailing,4
 2020-11-09,ncr,calamansi,50,40,80,prevailing,4
 2020-11-16,ncr,calamansi,60,40,90,prevailing,5
@@ -5293,7 +5323,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,calamansi,108.57,40,160,prevailing,7
 2026-10-26,ncr,calamansi,110,40,160,prevailing,7
 2026-11-02,ncr,calamansi,117.14,40,150,prevailing,7
-2026-11-09,ncr,calamansi,120,40,150,prevailing,6
+2026-11-09,ncr,calamansi,120,40,150,prevailing,7
+2026-11-16,ncr,calamansi,120,50,180,prevailing,7
 2020-11-02,ncr,carrot,82.5,60,120,prevailing,4
 2020-11-09,ncr,carrot,80,50,100,prevailing,4
 2020-11-16,ncr,carrot,100,10,150,prevailing,5
@@ -5599,7 +5630,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,carrot,128.57,80,180,prevailing,7
 2026-10-26,ncr,carrot,151.43,100,200,prevailing,7
 2026-11-02,ncr,carrot,172.86,80,230,prevailing,7
-2026-11-09,ncr,carrot,161.67,100,240,prevailing,6
+2026-11-09,ncr,carrot,161.43,100,240,prevailing,7
+2026-11-16,ncr,carrot,148.57,80,200,prevailing,7
 2025-10-13,ncr,carrot_imported,160,,,prevailing,1
 2025-10-20,ncr,carrot_imported,107.5,,,prevailing,1
 2025-10-27,ncr,carrot_imported,123.33,,,prevailing,1
@@ -5732,7 +5764,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,cauliflower,350,200,400,prevailing,7
 2026-10-26,ncr,cauliflower,346.43,250,400,prevailing,7
 2026-11-02,ncr,cauliflower,339.29,170,450,prevailing,7
-2026-11-09,ncr,cauliflower,283.33,160,450,prevailing,6
+2026-11-09,ncr,cauliflower,278.57,160,450,prevailing,7
+2026-11-16,ncr,cauliflower,228.57,120,380,prevailing,7
 2024-11-18,ncr,celery,199.17,90,300,midpoint,6
 2024-11-25,ncr,celery,205,100,320,midpoint,6
 2024-12-02,ncr,celery,200,120,290,midpoint,5
@@ -5836,7 +5869,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,celery,300,160,500,prevailing,7
 2026-10-26,ncr,celery,271.43,140,450,prevailing,7
 2026-11-02,ncr,celery,253.57,90,400,prevailing,7
-2026-11-09,ncr,celery,241.67,70,400,prevailing,6
+2026-11-09,ncr,celery,235.71,70,400,prevailing,7
+2026-11-16,ncr,celery,197.14,60,400,prevailing,7
 2020-11-02,ncr,chayote,40,25,60,prevailing,4
 2020-11-09,ncr,chayote,40,30,60,prevailing,4
 2020-11-16,ncr,chayote,46,30,70,prevailing,5
@@ -6142,7 +6176,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,chayote,56.43,20,100,prevailing,7
 2026-10-26,ncr,chayote,52.86,20,90,prevailing,7
 2026-11-02,ncr,chayote,51.43,25,90,prevailing,7
-2026-11-09,ncr,chayote,50,20,90,prevailing,6
+2026-11-09,ncr,chayote,50,20,90,prevailing,7
+2026-11-16,ncr,chayote,51.43,20,90,prevailing,7
 2025-09-22,ncr,chili_green,119.55,,,prevailing,2
 2025-09-29,ncr,chili_green,141.07,,,prevailing,3
 2025-10-06,ncr,chili_green,140,,,prevailing,1
@@ -6202,7 +6237,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,chili_green,200,50,300,prevailing,7
 2026-10-26,ncr,chili_green,150,60,280,prevailing,7
 2026-11-02,ncr,chili_green,150,60,300,prevailing,7
-2026-11-09,ncr,chili_green,150,60,260,prevailing,6
+2026-11-09,ncr,chili_green,154.29,60,260,prevailing,7
+2026-11-16,ncr,chili_green,132.14,50,250,prevailing,7
 2020-11-02,ncr,chili_labuyo,187.5,150,400,prevailing,4
 2020-11-09,ncr,chili_labuyo,200,180,300,prevailing,4
 2020-11-16,ncr,chili_labuyo,280,200,350,prevailing,5
@@ -6507,7 +6543,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,chili_labuyo,371.43,180,500,prevailing,7
 2026-10-26,ncr,chili_labuyo,325,190,500,prevailing,7
 2026-11-02,ncr,chili_labuyo,310.71,150,450,prevailing,7
-2026-11-09,ncr,chili_labuyo,283.33,120,350,prevailing,6
+2026-11-09,ncr,chili_labuyo,278.57,120,400,prevailing,7
+2026-11-16,ncr,chili_labuyo,235.71,100,400,prevailing,7
 2025-03-31,ncr,chili_red,136.21,,,prevailing,1
 2025-04-28,ncr,chili_red,121.75,,,prevailing,1
 2025-09-22,ncr,chili_red,355.96,,,prevailing,2
@@ -6856,7 +6893,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,eggplant,82.86,40,140,prevailing,7
 2026-10-26,ncr,eggplant,105.71,50,160,prevailing,7
 2026-11-02,ncr,eggplant,120,60,180,prevailing,7
-2026-11-09,ncr,eggplant,125,70,170,prevailing,6
+2026-11-09,ncr,eggplant,124.29,70,170,prevailing,7
+2026-11-16,ncr,eggplant,120,40,180,prevailing,7
 2020-11-02,ncr,galunggong_imported,243.33,220,260,prevailing,3
 2020-11-16,ncr,galunggong_imported,240,180,280,prevailing,5
 2020-11-23,ncr,galunggong_imported,252,220,320,prevailing,5
@@ -7066,7 +7104,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-07-20,ncr,galunggong_imported,240,200,240,prevailing,4
 2026-08-17,ncr,galunggong_imported,300,280,320,prevailing,3
 2026-11-02,ncr,galunggong_imported,257.5,250,260,prevailing,2
-2026-11-09,ncr,galunggong_imported,251.67,240,340,prevailing,6
+2026-11-09,ncr,galunggong_imported,250,240,340,prevailing,7
+2026-11-16,ncr,galunggong_imported,288.57,200,320,prevailing,7
 2020-11-02,ncr,galunggong_local,240,200,280,prevailing,4
 2020-11-09,ncr,galunggong_local,240,200,280,prevailing,4
 2020-11-16,ncr,galunggong_local,244,180,280,prevailing,5
@@ -7381,7 +7420,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,galunggong_local,294.29,200,380,prevailing,7
 2026-10-26,ncr,galunggong_local,300,200,380,prevailing,7
 2026-11-02,ncr,galunggong_local,300,200,400,prevailing,7
-2026-11-09,ncr,galunggong_local,300,220,400,prevailing,6
+2026-11-09,ncr,galunggong_local,300,220,400,prevailing,7
+2026-11-16,ncr,galunggong_local,295.71,200,400,prevailing,7
 2020-11-02,ncr,garlic_imported,92.5,80,120,prevailing,4
 2020-11-09,ncr,garlic_imported,92.5,80,140,prevailing,4
 2020-11-16,ncr,garlic_imported,100,80,140,prevailing,5
@@ -7687,7 +7727,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,garlic_imported,150,110,190,prevailing,7
 2026-10-26,ncr,garlic_imported,150,110,190,prevailing,7
 2026-11-02,ncr,garlic_imported,150,110,190,prevailing,7
-2026-11-09,ncr,garlic_imported,150,100,190,prevailing,6
+2026-11-09,ncr,garlic_imported,150,100,190,prevailing,7
+2026-11-16,ncr,garlic_imported,150,100,180,prevailing,7
 2021-03-08,ncr,garlic_local,200,100,300,prevailing,2
 2021-03-22,ncr,garlic_local,300,300,350,prevailing,3
 2021-04-12,ncr,garlic_local,300,300,350,prevailing,2
@@ -7935,7 +7976,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,garlic_local,350,300,450,prevailing,7
 2026-10-26,ncr,garlic_local,350,150,450,prevailing,7
 2026-11-02,ncr,garlic_local,350,350,450,prevailing,7
-2026-11-09,ncr,garlic_local,375,350,450,prevailing,6
+2026-11-09,ncr,garlic_local,378.57,350,450,prevailing,7
+2026-11-16,ncr,garlic_local,391.43,350,450,prevailing,7
 2020-11-02,ncr,ginger,185,160,300,prevailing,4
 2020-11-09,ncr,ginger,197.5,150,300,prevailing,4
 2020-11-16,ncr,ginger,186,150,300,prevailing,5
@@ -8241,7 +8283,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,ginger,200,130,280,prevailing,7
 2026-10-26,ncr,ginger,198.57,100,280,prevailing,7
 2026-11-02,ncr,ginger,200,120,280,prevailing,7
-2026-11-09,ncr,ginger,191.67,120,240,prevailing,6
+2026-11-09,ncr,ginger,192.86,120,260,prevailing,7
+2026-11-16,ncr,ginger,191.43,120,260,prevailing,7
 2025-09-22,ncr,ginger_imported,158.7,,,prevailing,2
 2025-09-29,ncr,ginger_imported,149.52,,,prevailing,3
 2025-10-06,ncr,ginger_imported,150,,,prevailing,1
@@ -8378,7 +8421,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,lettuce_green_ice,214.29,90,350,prevailing,7
 2026-10-26,ncr,lettuce_green_ice,200,80,350,prevailing,7
 2026-11-02,ncr,lettuce_green_ice,200,70,300,prevailing,7
-2026-11-09,ncr,lettuce_green_ice,200,50,280,prevailing,6
+2026-11-09,ncr,lettuce_green_ice,200,50,280,prevailing,7
+2026-11-16,ncr,lettuce_green_ice,171.43,50,280,prevailing,7
 2024-11-18,ncr,lettuce_iceberg,315.83,150,450,midpoint,6
 2024-11-25,ncr,lettuce_iceberg,320.83,200,400,midpoint,6
 2024-12-02,ncr,lettuce_iceberg,283,150,400,midpoint,5
@@ -8482,7 +8526,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,lettuce_iceberg,342.86,100,550,prevailing,7
 2026-10-26,ncr,lettuce_iceberg,300,80,450,prevailing,7
 2026-11-02,ncr,lettuce_iceberg,222.86,70,500,prevailing,7
-2026-11-09,ncr,lettuce_iceberg,200,70,400,prevailing,6
+2026-11-09,ncr,lettuce_iceberg,207.14,70,400,prevailing,7
+2026-11-16,ncr,lettuce_iceberg,207.14,60,400,prevailing,7
 2024-11-18,ncr,lettuce_romaine,312.5,180,450,midpoint,6
 2024-11-25,ncr,lettuce_romaine,297.5,150,450,midpoint,6
 2024-12-02,ncr,lettuce_romaine,271,130,400,midpoint,5
@@ -8586,7 +8631,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,lettuce_romaine,200,60,350,prevailing,7
 2026-10-26,ncr,lettuce_romaine,200,60,300,prevailing,7
 2026-11-02,ncr,lettuce_romaine,200,50,300,prevailing,7
-2026-11-09,ncr,lettuce_romaine,200,40,300,prevailing,6
+2026-11-09,ncr,lettuce_romaine,200,40,300,prevailing,7
+2026-11-16,ncr,lettuce_romaine,171.43,40,280,prevailing,7
 2020-11-02,ncr,mango_carabao,165,130,190,prevailing,4
 2020-11-09,ncr,mango_carabao,150,120,200,prevailing,4
 2020-11-16,ncr,mango_carabao,156,110,200,prevailing,5
@@ -8892,7 +8938,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,mango_carabao,250,160,350,prevailing,7
 2026-10-26,ncr,mango_carabao,250,160,380,prevailing,7
 2026-11-02,ncr,mango_carabao,257.14,160,380,prevailing,7
-2026-11-09,ncr,mango_carabao,250,160,380,prevailing,6
+2026-11-09,ncr,mango_carabao,250,160,380,prevailing,7
+2026-11-16,ncr,mango_carabao,250,160,350,prevailing,7
 2024-11-18,ncr,melon,106.67,60,150,midpoint,6
 2024-11-25,ncr,melon,106.67,60,150,midpoint,6
 2024-12-02,ncr,melon,103.5,60,150,midpoint,5
@@ -8996,7 +9043,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,melon,102.86,70,160,prevailing,7
 2026-10-26,ncr,melon,102.86,70,160,prevailing,7
 2026-11-02,ncr,melon,115.71,70,160,prevailing,7
-2026-11-09,ncr,melon,120,70,160,prevailing,6
+2026-11-09,ncr,melon,120,70,160,prevailing,7
+2026-11-16,ncr,melon,117.14,70,160,prevailing,7
 2025-12-08,ncr,mung_bean,132.25,100,170,average,4
 2025-12-15,ncr,mung_bean,130.08,100,170,average,7
 2025-12-22,ncr,mung_bean,130.54,100,170,average,7
@@ -9045,7 +9093,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,mung_bean,147.25,90,190,average,7
 2026-10-26,ncr,mung_bean,147.05,100,190,average,7
 2026-11-02,ncr,mung_bean,146.7,110,180,average,7
-2026-11-09,ncr,mung_bean,146.74,100,180,average,6
+2026-11-09,ncr,mung_bean,146.87,100,180,average,7
+2026-11-16,ncr,mung_bean,146.3,100,180,average,7
 2025-09-22,ncr,pampano_imported,402.34,,,prevailing,2
 2025-09-29,ncr,pampano_imported,405.95,,,prevailing,3
 2025-10-06,ncr,pampano_imported,416.43,,,prevailing,1
@@ -9425,7 +9474,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,papaya,80,50,120,prevailing,7
 2026-10-26,ncr,papaya,80,50,120,prevailing,7
 2026-11-02,ncr,papaya,80,50,120,prevailing,7
-2026-11-09,ncr,papaya,80,50,120,prevailing,6
+2026-11-09,ncr,papaya,80,50,120,prevailing,7
+2026-11-16,ncr,papaya,80,50,120,prevailing,7
 2020-11-02,ncr,pechay_baguio,72.5,60,100,prevailing,4
 2020-11-09,ncr,pechay_baguio,77.5,60,100,prevailing,4
 2020-11-16,ncr,pechay_baguio,106,70,150,prevailing,5
@@ -9740,7 +9790,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,pechay_baguio,120,48,200,prevailing,7
 2026-10-26,ncr,pechay_baguio,120,39,180,prevailing,7
 2026-11-02,ncr,pechay_baguio,101.43,35,180,prevailing,7
-2026-11-09,ncr,pechay_baguio,100,25,180,prevailing,6
+2026-11-09,ncr,pechay_baguio,100,25,180,prevailing,7
+2026-11-16,ncr,pechay_baguio,85.71,30,140,prevailing,7
 2020-11-02,ncr,pechay_native,152.5,100,200,prevailing,4
 2020-11-09,ncr,pechay_native,151.25,120,200,prevailing,4
 2020-11-16,ncr,pechay_native,180,110,200,prevailing,5
@@ -10046,7 +10097,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,pechay_native,102.86,60,180,prevailing,7
 2026-10-26,ncr,pechay_native,97.14,50,180,prevailing,7
 2026-11-02,ncr,pechay_native,94.29,30,180,prevailing,7
-2026-11-09,ncr,pechay_native,86.67,30,130,prevailing,6
+2026-11-09,ncr,pechay_native,85.71,30,130,prevailing,7
+2026-11-16,ncr,pechay_native,80,30,140,prevailing,7
 2024-11-18,ncr,pomelo,171.67,100,250,midpoint,6
 2024-11-25,ncr,pomelo,168.33,80,250,midpoint,6
 2024-12-02,ncr,pomelo,164,80,250,midpoint,5
@@ -10150,7 +10202,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,pomelo,186.43,120,260,prevailing,7
 2026-10-26,ncr,pomelo,172.14,50,300,prevailing,7
 2026-11-02,ncr,pomelo,154.29,70,270,prevailing,7
-2026-11-09,ncr,pomelo,170,70,270,prevailing,6
+2026-11-09,ncr,pomelo,171.43,70,270,prevailing,7
+2026-11-16,ncr,pomelo,165,70,260,prevailing,7
 2020-11-02,ncr,pork_kasim,300,265,320,prevailing,4
 2020-11-09,ncr,pork_kasim,297.5,270,320,prevailing,4
 2020-11-16,ncr,pork_kasim,300,270,330,prevailing,5
@@ -10456,7 +10509,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,pork_kasim,306.28,225,380,average,7
 2026-10-26,ncr,pork_kasim,303.61,225,380,average,7
 2026-11-02,ncr,pork_kasim,305.37,230,380,average,7
-2026-11-09,ncr,pork_kasim,309.5,240,380,average,6
+2026-11-09,ncr,pork_kasim,309.52,240,380,average,7
+2026-11-16,ncr,pork_kasim,310.37,255,380,average,7
 2020-11-02,ncr,pork_liempo,320,280,370,prevailing,4
 2020-11-09,ncr,pork_liempo,320,280,350,prevailing,4
 2020-11-16,ncr,pork_liempo,320,280,400,prevailing,5
@@ -10759,7 +10813,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,pork_liempo,363.18,260,440,average,7
 2026-10-26,ncr,pork_liempo,359.42,245,440,average,7
 2026-11-02,ncr,pork_liempo,363.24,240,440,average,7
-2026-11-09,ncr,pork_liempo,367.23,280,440,average,6
+2026-11-09,ncr,pork_liempo,367.24,280,440,average,7
+2026-11-16,ncr,pork_liempo,368.51,300,460,average,7
 2020-11-02,ncr,potato,77.5,60,100,prevailing,4
 2020-11-09,ncr,potato,75,50,100,prevailing,4
 2020-11-16,ncr,potato,80,60,120,prevailing,5
@@ -11065,7 +11120,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,potato,177.14,120,240,prevailing,7
 2026-10-26,ncr,potato,180,120,220,prevailing,7
 2026-11-02,ncr,potato,180,130,220,prevailing,7
-2026-11-09,ncr,potato,180,120,200,prevailing,6
+2026-11-09,ncr,potato,180,120,220,prevailing,7
+2026-11-16,ncr,potato,166.43,40,220,prevailing,7
 2020-11-02,ncr,red_onion_imported,117.5,100,160,prevailing,4
 2020-11-09,ncr,red_onion_imported,120,100,240,prevailing,4
 2020-11-16,ncr,red_onion_imported,168,100,300,prevailing,5
@@ -11228,6 +11284,7 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-26,ncr,red_onion_imported,120,120,120,prevailing,5
 2026-11-02,ncr,red_onion_imported,100,90,100,prevailing,2
 2026-11-09,ncr,red_onion_imported,100,100,100,prevailing,4
+2026-11-16,ncr,red_onion_imported,130,,130,prevailing,1
 2020-11-02,ncr,red_onion_local,210,150,240,prevailing,4
 2020-11-09,ncr,red_onion_local,207.5,180,300,prevailing,4
 2020-11-16,ncr,red_onion_local,256,200,300,prevailing,5
@@ -11542,7 +11599,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,red_onion_local,120,80,190,prevailing,7
 2026-10-26,ncr,red_onion_local,120,70,200,prevailing,7
 2026-11-02,ncr,red_onion_local,120,80,180,prevailing,7
-2026-11-09,ncr,red_onion_local,121.67,80,180,prevailing,6
+2026-11-09,ncr,red_onion_local,121.43,80,180,prevailing,7
+2026-11-16,ncr,red_onion_local,128.57,80,180,prevailing,7
 2025-04-28,ncr,salmon_belly_imported,440,,,prevailing,1
 2025-05-05,ncr,salmon_belly_imported,400,,,prevailing,1
 2025-05-12,ncr,salmon_belly_imported,300,,,prevailing,1
@@ -11855,7 +11913,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,sardines,160,80,340,prevailing,7
 2026-10-26,ncr,sardines,222.86,100,340,prevailing,7
 2026-11-02,ncr,sardines,189.29,100,340,prevailing,7
-2026-11-09,ncr,sardines,271.67,100,360,prevailing,6
+2026-11-09,ncr,sardines,250,100,360,prevailing,7
+2026-11-16,ncr,sardines,300,80,360,prevailing,7
 2020-11-02,ncr,sitao,100,70,170,prevailing,4
 2020-11-09,ncr,sitao,100,60,160,prevailing,4
 2020-11-16,ncr,sitao,162,90,200,prevailing,5
@@ -12161,7 +12220,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,sitao,120,50,200,prevailing,7
 2026-10-26,ncr,sitao,115.71,40,180,prevailing,7
 2026-11-02,ncr,sitao,115.71,50,150,prevailing,7
-2026-11-09,ncr,sitao,116.67,40,150,prevailing,6
+2026-11-09,ncr,sitao,117.14,40,150,prevailing,7
+2026-11-16,ncr,sitao,105.71,60,150,prevailing,7
 2020-11-02,ncr,squash,33.75,25,50,prevailing,4
 2020-11-09,ncr,squash,40,25,55,prevailing,4
 2020-11-16,ncr,squash,40,25,65,prevailing,5
@@ -12467,7 +12527,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,squash,60,20,100,prevailing,7
 2026-10-26,ncr,squash,60,20,100,prevailing,7
 2026-11-02,ncr,squash,60,20,100,prevailing,7
-2026-11-09,ncr,squash,60,20,100,prevailing,6
+2026-11-09,ncr,squash,60,20,100,prevailing,7
+2026-11-16,ncr,squash,60,30,100,prevailing,7
 2024-04-15,ncr,squid,345,200,460,midpoint,5
 2024-04-22,ncr,squid,350.83,250,440,midpoint,6
 2024-04-29,ncr,squid,341.67,200,440,midpoint,6
@@ -12602,7 +12663,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,squid,500,360,600,prevailing,7
 2026-10-26,ncr,squid,500,300,600,prevailing,7
 2026-11-02,ncr,squid,500,360,600,prevailing,7
-2026-11-09,ncr,squid,498.33,360,600,prevailing,6
+2026-11-09,ncr,squid,498.57,360,600,prevailing,7
+2026-11-16,ncr,squid,492.86,360,600,prevailing,7
 2025-05-12,ncr,squid_imported,380,,,prevailing,1
 2025-07-14,ncr,squid_imported,420,,,prevailing,1
 2025-08-25,ncr,squid_imported,440,,,prevailing,1
@@ -13023,7 +13085,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,tilapia,160,110,200,prevailing,7
 2026-10-26,ncr,tilapia,160,120,200,prevailing,7
 2026-11-02,ncr,tilapia,160,120,200,prevailing,7
-2026-11-09,ncr,tilapia,159.17,120,200,prevailing,6
+2026-11-09,ncr,tilapia,159.29,120,200,prevailing,7
+2026-11-16,ncr,tilapia,160,120,200,prevailing,7
 2020-11-02,ncr,tomato,140,120,200,prevailing,4
 2020-11-09,ncr,tomato,140,100,200,prevailing,4
 2020-11-16,ncr,tomato,180,140,200,prevailing,5
@@ -13338,7 +13401,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,tomato,118.57,50,160,prevailing,7
 2026-10-26,ncr,tomato,108.57,40,150,prevailing,7
 2026-11-02,ncr,tomato,121.43,50,160,prevailing,7
-2026-11-09,ncr,tomato,121.67,70,180,prevailing,6
+2026-11-09,ncr,tomato,121.43,70,180,prevailing,7
+2026-11-16,ncr,tomato,120,50,170,prevailing,7
 2024-12-02,ncr,watermelon,75,60,90,midpoint,1
 2024-12-09,ncr,watermelon,75,60,90,midpoint,5
 2024-12-16,ncr,watermelon,75,60,90,midpoint,5
@@ -13440,7 +13504,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,watermelon,80,60,100,prevailing,7
 2026-10-26,ncr,watermelon,80,60,90,prevailing,7
 2026-11-02,ncr,watermelon,80,50,90,prevailing,7
-2026-11-09,ncr,watermelon,80,60,100,prevailing,6
+2026-11-09,ncr,watermelon,80,60,100,prevailing,7
+2026-11-16,ncr,watermelon,80,60,100,prevailing,7
 2020-11-02,ncr,white_onion_imported,95,70,150,prevailing,4
 2020-11-09,ncr,white_onion_imported,100,70,140,prevailing,4
 2020-11-16,ncr,white_onion_imported,100,70,150,prevailing,5
@@ -13689,7 +13754,8 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,white_onion_imported,241.43,150,300,prevailing,7
 2026-10-26,ncr,white_onion_imported,177.86,100,300,prevailing,7
 2026-11-02,ncr,white_onion_imported,160.71,80,280,prevailing,7
-2026-11-09,ncr,white_onion_imported,140.83,90,240,prevailing,6
+2026-11-09,ncr,white_onion_imported,142.14,90,240,prevailing,7
+2026-11-16,ncr,white_onion_imported,142.14,80,200,prevailing,7
 2020-11-02,ncr,white_onion_local,100,100,120,prevailing,1
 2021-03-08,ncr,white_onion_local,80,60,100,prevailing,5
 2021-03-15,ncr,white_onion_local,80,60,90,prevailing,5
@@ -14212,4 +14278,5 @@ week_start,series,commodity_id,price,low,high,basis,n_days
 2026-10-19,ncr,whole_chicken,215.03,155,250,average,7
 2026-10-26,ncr,whole_chicken,205.32,150,240,average,7
 2026-11-02,ncr,whole_chicken,201.05,150,240,average,7
-2026-11-09,ncr,whole_chicken,202.64,160,240,average,6
+2026-11-09,ncr,whole_chicken,202.42,160,240,average,7
+2026-11-16,ncr,whole_chicken,201.45,155,240,average,7
